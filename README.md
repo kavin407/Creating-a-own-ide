@@ -41,7 +41,7 @@ sudo apt install python3-tk
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/kavin-ide.git
+https://github.com/kavin407/Creating-My-own-ide.git
 cd kavin-ide
 ```
 
